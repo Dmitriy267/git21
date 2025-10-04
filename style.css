@@ -1,0 +1,17 @@
+* {
+    margin: 0 auto;
+    padding: 0 16px;
+    box-sizing: border-box;
+}
+.content {
+    display: block;
+    padding: 20px 0 0 20px;
+}
+#p {
+    margin-top: 30px;
+    text-align: center;
+}
+.btn {
+    background-color: rgb(94, 94, 240);
+    color: bisque;
+}
